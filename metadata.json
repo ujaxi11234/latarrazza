@@ -1,0 +1,6 @@
+{
+  "name": "La Terrazza Café & Restaurant",
+  "description": "An Elevated Dining Experience at The Centaurus Mall, Islamabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
